@@ -15,12 +15,12 @@ Solutions
 
 Convert all log files (except the `latest.log` maybe) to a format that contains
 all required information, such as
-- every join and leave event, with the associated player's UUID (#10, #11)
-- players online when the log file was closed (#2)
+- every join and leave event, with the associated player's UUID
+- players online when the log file was closed
 - a mapping from in-game name to UUID for all players still online
 
 When parsing log files, assume
-- there is a parsed pendant of every previous log file (#3)
+- there is a parsed pendant of every previous log file
 - oldest log files are read first
 - the oldest log file was created by starting the server, not by *midnight wrapping*
 - there should be a stop event for each start event (excluding the first), so if there is a start event without a stop event, the server likely has crashed and we need to handle *incomplete logs*
