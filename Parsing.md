@@ -57,6 +57,7 @@ See also [layer model](layer-model)
     - login from other location
     - timeout relog without server noticing
   - players online on stop
-  - random lines without timestamp
+  - renamed players
   - chat
     - using keywords like stop, start etc
+  - random lines without timestamp
