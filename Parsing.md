@@ -1,7 +1,7 @@
-mc-logalizer parses logs to a json database to eliminate reparsing effort and also handle [various problems](https://github.com/Gjum/mc-logalyzer/wiki/Problems-and-Solutions) that appear when trying to interpret logs.
+mc-logalizer parses logs to a json database to eliminate reparsing effort and also handle [various problems](../Problems-and-Solutions) that appear when trying to interpret logs.
 
-This page references layer 3 of the layer model.
-The parsefile format is documented [here](https://github.com/Gjum/mc-logalyzer/wiki/File-Format).
+This page references layer 3 of the [layer model](../Layer-Model).
+The parsefile format is documented [here](../File-Format).
 
 ## iterative parsing
 To save time on computing the logs, iterative parsing is used to only parse each log (except the latest.log) once and save data in a key-value format, namely json.
@@ -42,7 +42,7 @@ condjson(no)->parseprev->parse->save(left)->return
 condjson(yes)->read->return
 -->
 
-See also [layer model](https://github.com/Gjum/mc-logalyzer/wiki/layer-model)
+See also [layer model](../layer-model)
 
 ## parser test cases
   - restart
