@@ -19,7 +19,7 @@ all required information, such as
 - players online when the log file was closed
 - a mapping from in-game name to UUID for all players still online
 
-Detailed file format documentation: [here](https://github.com/Gjum/mc-logalyzer/wiki/File-Format).
+[Detailed file format documentation](File-Format)
 
 When parsing log files, assume
 - there is a parsed pendant of every previous log file
@@ -29,4 +29,4 @@ When parsing log files, assume
 
 This makes sure that every player join is noticed, and no *ghost players* are online.
 
-Detailed list of every exception that needs to be handled and tested is on the [Parser](https://github.com/Gjum/mc-logalyzer/wiki/Parsing#parser-test-cases) wiki page.
+Detailed list of every exception that needs to be handled and tested is on the [Parser wiki page](Parsing#parser-test-cases).
