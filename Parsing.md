@@ -1,3 +1,6 @@
+mc-logalizer parses logs to a json database to eliminate reparsing effort and also handle [various problems](https://github.com/Gjum/mc-logalyzer/wiki/Problems-and-Solutions) that appear when trying to interpret logs.
+Parsefile format is documented [here](https://github.com/Gjum/mc-logalyzer/wiki/File-Format).
+
 ## iterative parsing
 To save time on computing the logs, iterative parsing is used to only parse each log (except the latest.log) once and save data in a key-value format, namely json.
 It works based on the following asumptions:
