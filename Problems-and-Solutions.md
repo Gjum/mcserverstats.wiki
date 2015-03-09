@@ -19,6 +19,8 @@ all required information, such as
 - players online when the log file was closed
 - a mapping from in-game name to UUID for all players still online
 
+Detailed file format documentation: [here](https://github.com/Gjum/mc-logalyzer/wiki/File-Format).
+
 When parsing log files, assume
 - there is a parsed pendant of every previous log file
 - oldest log files are read first
@@ -26,3 +28,5 @@ When parsing log files, assume
 - there should be a stop event for each start event (excluding the first), so if there is a start event without a stop event, the server likely has crashed and we need to handle *incomplete logs*
 
 This makes sure that every player join is noticed, and no *ghost players* are online.
+
+Detailed list of every exception that needs to be handled and tested is on the [Parser](https://github.com/Gjum/mc-logalyzer/wiki/Parsing#parser-test-cases) wiki page.
