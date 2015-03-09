@@ -13,6 +13,30 @@ This leads to the following meta-parsing process:
 2. If it is present, skip to 3. If not, parse (all earlier logs if not parsed and) the log referred to.
 3. Read requested data from log and return
 
+![parsing flowchart](http://i.imgur.com/rJaCU8y.png)
+<!-- generated with http://adrai.github.io/flowchart.js/
+code:
+
+st=>start: parsing call for specific time
+return=>end: return data
+nodata=>end: no data!
+parse=>operation: parse current log
+read=>operation: read
+save=>operation: save to .log.json
+condlog=>condition: Is there a
+matching log?
+condjson=>condition: Is the
+log parsed?
+parseprev=>inputoutput: call same routine for previous
+log for incremental parsing
+
+st->condlog
+condlog(no)->nodata
+condlog(yes)->condjson
+condjson(no)->parseprev->parse->save(left)->return
+condjson(yes)->read->return
+-->
+
 See also [layer model](https://github.com/Gjum/mc-logalyzer/wiki/layer-model)
 
 ## parser test cases
