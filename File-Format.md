@@ -1,4 +1,4 @@
-The parsed data is stored in json format which can easily be imported. The Data gets parsed by layer 4 and read and written by layer 3.
+The parsed data is stored in json format which can easily be imported. The data gets parsed by layer 4 and read and written by layer 3.
 
 It features the following attributes:
 - UUID -> most recent player name, color
