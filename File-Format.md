@@ -37,20 +37,14 @@ JSON Structure
       "color": "2",
       "from": "11:11:04",
       "to": "11:11:05"
-    },
-    {
-      "uuid": "1234",
-      "name": "notch",
-      "color": "3",
-      "from": "11:11:06",
-      "to": ""
     }
   ],
   "still-online": [
     {
       "uuid": "1234",
       "name": "notch",
-      "color": "k"
+      "color": "3",
+      "from": "11:11:06"
     }
   ]
 }
