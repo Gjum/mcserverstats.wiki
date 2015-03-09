@@ -1,6 +1,7 @@
 Functionality can be splitted into two main tasks: Parsing logs incrementally and using this data to create output. A user would only call for a graph and logs can be parsed only if needed.
 
 A layer model is introduced to organize the various tasks.
+
 1. layer provides UI, possibly merge with layer 2
   - for certain use-cases (e.g. "create timeline of last 24h for website")
   - for detailed interaction with layer 2 (every possibility)
