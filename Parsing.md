@@ -58,3 +58,5 @@ See also [layer model](https://github.com/Gjum/mc-logalyzer/wiki/layer-model)
     - timeout relog without server noticing
   - players online on stop
   - random lines without timestamp
+  - chat
+    - using keywords like stop, start etc
