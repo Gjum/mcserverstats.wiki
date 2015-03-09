@@ -1,0 +1,3 @@
+Welcome to the mc-logalyzer wiki!
+
+...
