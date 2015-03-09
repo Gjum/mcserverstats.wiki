@@ -23,8 +23,7 @@ and some more, which are not relevant
 [03:47:47] [Server thread/INFO]: §6malory§r joined the game
 ...
 [05:57:39] [User Authenticator #3/INFO]: UUID of player malory is deadbeef-b00b-1337-9001-0123456789ab
-[05:57:39] [Server thread/INFO]: malory lost connection: TextComponent{text='You logged in from another location', siblings=[], style=Style{hasParent=false, color=null, bold=null, italic=null, underlined=null, obfuscated=null,
-clickEvent=null, hoverEvent=null, insertion=null}}
+[05:57:39] [Server thread/INFO]: malory lost connection: <double join reason, see below>
 [05:57:39] [Server thread/INFO]: §6malory§r left the game
 [05:57:39] [Server thread/WARN]: handleDisconnection() called twice                                                                                                                                                            
 [05:57:39] [Server thread/INFO]: malory[/89.0.123.145:54321] logged in with entity id 456 at (-23.42, 321.0, 9000.1)
@@ -44,7 +43,7 @@ Pre-1.8.3, for compatibility:
 [14:12:14] [User Authenticator #3/INFO]: UUID of player malory is deadbeef-b00b-1337-9001-0123456789ab
 [14:12:14] [Server thread/INFO]: malory[/89.0.123.145:54321] logged in with entity id 123 at (-23.42, 321.0, 9000.1)
 [14:12:14] [Server thread/INFO]: §6malory§r joined the game
-[14:12:14] [Server thread/INFO]: malory lost connection: TextComponent{text='You logged in from another location', siblings=[], style=Style{hasParent=false, color=null, bold=null, italic=null, underlined=null, obfuscated=null, clickEvent=null, hoverEvent=null, insertion=null}}                                                                                                                                                   
+[14:12:14] [Server thread/INFO]: malory lost connection: <double join reason, see below>
 [14:12:14] [Server thread/INFO]: §6malory§r left the game
 ...
 [17:37:26] [Server thread/INFO]: malory lost connection: <normal reason, see below>
