@@ -1,5 +1,7 @@
 mc-logalizer parses logs to a json database to eliminate reparsing effort and also handle [various problems](https://github.com/Gjum/mc-logalyzer/wiki/Problems-and-Solutions) that appear when trying to interpret logs.
-Parsefile format is documented [here](https://github.com/Gjum/mc-logalyzer/wiki/File-Format).
+
+This page references layer 3 of the layer model.
+The parsefile format is documented [here](https://github.com/Gjum/mc-logalyzer/wiki/File-Format).
 
 ## iterative parsing
 To save time on computing the logs, iterative parsing is used to only parse each log (except the latest.log) once and save data in a key-value format, namely json.
@@ -13,7 +15,7 @@ It works based on the following asumptions:
 This leads to the following meta-parsing process:
 
 1. The get data-call references a specific time. Determine wether the timeslice is existent (log) and present in the database (json) or not.
-2. If it is present, skip to 3. If not, parse (all earlier logs if not parsed and) the log referred to.
+2. If it is present, skip to 3. If not, parse (layer 4) (all earlier logs if not parsed and) the log referred to.
 3. Read requested data from log and return
 
 ![parsing flowchart](http://i.imgur.com/rJaCU8y.png)
@@ -47,11 +49,12 @@ See also [layer model](https://github.com/Gjum/mc-logalyzer/wiki/layer-model)
     - at midnight
   - incomplete logs
     - *midnight wrapping*
-      - at the beginning
-      - at the end
+      - as the beginning & the end of the log
+      - with & without players online
     - "soft" crash (server stops)
     - "hard" crash java error, log looks like *midnight wrapping*
   - multiple consecutive logins
     - login from other location
     - timeout relog without server noticing
+  - players online on stop
   - random lines without timestamp
