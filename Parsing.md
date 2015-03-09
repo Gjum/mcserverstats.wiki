@@ -1,0 +1,30 @@
+## iterative parsing
+To save time on computing the logs, iterative parsing is used to only parse each log (except the latest.log) once and save data in a key-value format, namely json.
+It works based on the following asumptions:
+
+  - there is a parsed pendant of every previous log file (#3)
+  - oldest log files are read first
+  - the oldest logfile was created by starting the server, not by *midnight wrapping*
+  - there should be a stop event for each start event (excluding the first), so if there is a start event without a stop event, the server likely has crashed and we need to handle *incomplete logs*
+
+This leads to the following meta-parsing process:
+
+1. The get data-call references a specific time. Determine wether the timeslice is existent (log) and present in the database (json) or not.
+2. If it is present, skip to 3. If not, parse (all earlier logs if not parsed and) the log referred to.
+3. Read requested data from log and return
+
+See also [layer model](https://github.com/Gjum/mc-logalyzer/wiki/layer-model)
+
+## parser test cases
+  - restart
+    - at midnight
+  - incomplete logs
+    - *midnight wrapping*
+      - at the beginning
+      - at the end
+    - "soft" crash (server stops)
+    - "hard" crash java error, log looks like *midnight wrapping*
+  - multiple consecutive logins
+    - login from other location
+    - timeout relog without server noticing
+  - random lines without timestamp
