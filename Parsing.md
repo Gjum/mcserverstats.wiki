@@ -1,20 +1,20 @@
-mc-logalizer parses logs to a json database to eliminate reparsing effort and also handle [various problems](Problems-and-Solutions) that appear when trying to interpret logs.
+mc-logalizer parses logs to a JSON database to eliminate reparsing effort and also handle [various problems](Problems-and-Solutions) that appear when trying to interpret logs.
 
 This page references layer 3 of the [layer model](Layer-Model).
-The parsefile format is documented [here](File-Format).
+The parse file format is documented in [File Format](File-Format).
 
-## iterative parsing
-To save time on computing the logs, iterative parsing is used to only parse each log (except the latest.log) once and save data in a key-value format, namely json.
-It works based on the following asumptions:
+## Iterative Parsing
+To save time on analyzing the logs, iterative parsing is used to only parse each log (except the latest.log) once and save the relevant data in JSON.
+It works based on the following assumptions:
 
   - there is a parsed pendant of every previous log file (#3)
   - oldest log files are read first
-  - the oldest logfile was created by starting the server, not by *midnight wrapping*
+  - the oldest log file was created by starting the server, not by *midnight wrapping*
   - there should be a stop event for each start event (excluding the first), so if there is a start event without a stop event, the server likely has crashed and we need to handle *incomplete logs*
 
 This leads to the following meta-parsing process:
 
-1. The get data-call references a specific time. Determine wether the timeslice is existent (log) and present in the database (json) or not.
+1. The get data-call references a specific time. Determine whether the time slice is existent (log) and present in the database (JSON) or not.
 2. If it is present, skip to 3. If not, parse (layer 4) (all earlier logs if not parsed and) the log referred to.
 3. Read requested data from log and return
 
@@ -42,22 +42,26 @@ condjson(no)->parseprev->parse->save(left)->return
 condjson(yes)->read->return
 -->
 
-See also [layer model](layer-model)
+See also the [Layer Model](Layer-Model).
 
-## parser test cases
-  - restart
-    - at midnight
-  - incomplete logs
-    - *midnight wrapping*
-      - as the beginning & the end of the log
-      - with & without players online
-    - "soft" crash (server stops)
-    - "hard" crash java error, log looks like *midnight wrapping*
-  - multiple consecutive logins
-    - login from other location
-    - timeout relog without server noticing
-  - players online on stop
-  - renamed players
-  - chat
-    - using keywords like stop, start etc
-  - random lines without timestamp
+## Parser Test Cases
+- restart
+  - during the day
+  - at midnight
+- incomplete logs
+  - *midnight wrapping*
+    - at the beginning & the end of the log
+    - with & without players online
+  - "soft" crash: server stopped
+  - "hard" crash:
+    - java error
+    - no error, log looks like *midnight wrapping*
+- multiple consecutive logins
+  - login from other location
+  - client timeout server noticing
+- players online on stop
+- player renaming
+  - multi login
+- disturbing chat
+  - using keywords like stop, start, join etc
+- random lines without timestamp (like errors)
