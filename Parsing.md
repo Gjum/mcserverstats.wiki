@@ -52,16 +52,16 @@ See also the [Layer Model](Layer-Model).
   - *midnight wrapping*
     - at the beginning & the end of the log
     - with & without players online
-  - "soft" crash: server stopped
-  - "hard" crash:
+  - server stopped
+  - crash:
     - java error
     - no error, log looks like *midnight wrapping*
 - multiple consecutive logins
   - login from other location
-  - client timeout server noticing
+  - client timeout, server not noticing
 - players online on stop
 - player renaming
   - multi login
 - disturbing chat
-  - using keywords like stop, start, join etc
-- random lines without timestamp (like errors)
+  - using keywords like stop, start, join etc.
+- random lines without timestamp (e.g. java errors)
