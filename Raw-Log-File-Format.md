@@ -25,7 +25,7 @@ and some more, which are not relevant
 [05:57:39] [User Authenticator #3/INFO]: UUID of player malory is deadbeef-b00b-1337-9001-0123456789ab
 [05:57:39] [Server thread/INFO]: malory lost connection: <double join reason, see below>
 [05:57:39] [Server thread/INFO]: §6malory§r left the game
-[05:57:39] [Server thread/WARN]: handleDisconnection() called twice                                                                                                                                                            
+[05:57:39] [Server thread/WARN]: handleDisconnection() called twice
 [05:57:39] [Server thread/INFO]: malory[/89.0.123.145:54321] logged in with entity id 456 at (-23.42, 321.0, 9000.1)
 [05:57:39] [Server thread/INFO]: §6malory§r joined the game
 ...
