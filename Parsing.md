@@ -18,7 +18,7 @@ This leads to the following meta-parsing process:
 2. If it is present, skip to 3. If not, parse (layer 4) (all earlier logs if not parsed and) the log referred to.
 3. Read requested data from log and return
 
-![parsing flowchart](http://i.imgur.com/rJaCU8y.png)
+![parsing flowchart](http://i.imgur.com/PCUDv2H.png)
 <!-- generated with http://adrai.github.io/flowchart.js/
 code:
 
@@ -34,6 +34,7 @@ condjson=>condition: Is the
 log parsed?
 parseprev=>inputoutput: call same routine for previous
 log for incremental parsing
+request online-list
 
 st->condlog
 condlog(no)->nodata
