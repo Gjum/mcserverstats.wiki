@@ -11,3 +11,13 @@ Currently covered are the following use cases:
   - ...
 
 All this data can be output as text, and the items marked with * also as timeline graph (or punchcard).
+
+Desired graph drawing options:
+  - fill modes
+    - fill empty spaces to match defined time range exactly (standard?)
+    - clip off empty spaces at left and right
+    - clip every empty space (with minimal spacing between to activity ranges)
+  - dimensions: height and/or width (standard: height is fixed to eg 100px and width automatic)
+  - colors (including alpha)
+    - background
+    - labeling
