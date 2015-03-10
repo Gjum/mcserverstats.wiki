@@ -13,8 +13,8 @@ It features the following attributes:
 ```yaml
 started: true
 stopped: false
-first-event: 1425999800
-last-event: 1425999999
+first_event: 1425999800
+last_event: 1425999999
 online:
   - [12345678-1234-1234-1234-1234567890ab, notch, 1425999906]
 times:
