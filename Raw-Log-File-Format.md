@@ -1,7 +1,7 @@
 ## Server Start
 `[12:34:56] [Server thread/INFO]: Starting minecraft server version 1.8.3`
 
-and some more, which are not relevant
+and some more, which are not relevant for parsing.
 
 ## Chat
 ```
@@ -51,7 +51,7 @@ Pre-1.8.3, for compatibility:
 ```
 ## Player Leave
 ```
-[12:34:56] [Server thread/INFO]: player lost connection: <reason>`
+[12:34:56] [Server thread/INFO]: player lost connection: <reason>
 [12:34:56] [Server thread/INFO]: §2player§r left the game
 ```
 where the `<reason>` is one of
@@ -59,3 +59,28 @@ where the `<reason>` is one of
 - double join: `TextComponent{text='You logged in from another location', siblings=[], style=Style{hasParent=false, color=null, bold=null, italic=null, underlined=null, obfuscated=null, clickEvent=null, hoverEvent=null, insertion=null}}`
 - internal error: `TranslatableComponent{key='disconnect.genericReason', args=[Internal Exception: java.lang.StackOverflowError], siblings=[], style=Style{hasParent=false, color=null, bold=null, italic=null, underlined=null, obfuscated=null, clickEvent=null, hoverEvent=null, insertion=null}}`
 - and maybe more
+
+## Color Codes
+Color Codes apply to all player mentions, that are announced in chat. Notice there may also be no color code present, which defaults to white.
+List of the 16 color codes:
+
+| §  | hex val | name         |
+|----|---------|--------------|
+| §0 | #000000 | black        |
+| §1 | #0000AA | dark_blue    |
+| §2 | #00AA00 | dark_green   |
+| §3 | #00AAAA | dark_aqua    |
+| §4 | #AA0000 | dark_red     |
+| §5 | #AA00AA | dark_purple  |
+| §6 | #FFAA00 | gold         |
+| §7 | #AAAAAA | gray         |
+| §8 | #555555 | dark_gray    |
+| §9 | #5555FF | blue         |
+| §a | #55FF55 | green        |
+| §b | #55FFFF | aqua         |
+| §c | #FF5555 | red          |
+| §d | #FF55FF | light_purple |
+| §e | #FFFF55 | yellow       |
+| §f | #FFFFFF | white        |
+
+For more details and more formatting codes see the [minecraft wiki](http://minecraft.gamepedia.com/Color_codes).
