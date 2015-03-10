@@ -3,6 +3,11 @@
 
 and some more, which are not relevant for parsing.
 
+## Server Stop
+`[12:34:56] [Server thread/INFO]: Stopping server`
+
+and some more, which are not relevant for parsing.
+
 ## Chat
 ```
 [12:34:56] [Server thread/INFO]: [Server] Server message
