@@ -15,6 +15,7 @@ JSON Structure
 {
   "first-event": "11:00:00",
   "last-event": "12:34:56",
+  "started": true,
   "stopped": true,
   "times": [
     {
