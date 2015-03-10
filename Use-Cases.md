@@ -1,6 +1,6 @@
 The mc-logalizer is designed as an allround minecraft log analization tool and can be used for many applications.
 
-This article refers to layer 1 of the [layer model](../Layer-Model).
+This article refers to layer 1 of the [layer model](Layer-Model).
 
 Currently covered are the following use cases:
 
