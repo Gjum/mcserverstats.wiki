@@ -13,14 +13,14 @@ It features the following attributes:
 ```yaml
 started: y
 stopped: n
-first-event: 11:00:00
-last-event: 12:34:56
+first-event: 1425999800
+last-event: 1425999999
 online:
-  - [1234, notch, 11:11:06]
+  - [1234, notch, 1425999906]
 times:
-  - [1234, notch, 11:11:00, 11:11:01]
-  - [1234, notch_renamed, 11:11:02, 11:11:03]
-  - [2345, jeb_, 11:11:04, 11:11:05]
+  - [1234, notch, 1425999900, 1425999901]
+  - [1234, notch_renamed, 1425999902, 1425999904]
+  - [2345, jeb_, 1425999903, 1425999905]
 ```
 
 ## JSON Structure
