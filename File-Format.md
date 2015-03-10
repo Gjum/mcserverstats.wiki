@@ -11,8 +11,8 @@ It features the following attributes:
 
 ## YAML Structure
 ```yaml
-started: y
-stopped: n
+started: true
+stopped: false
 first-event: 1425999800
 last-event: 1425999999
 online:
