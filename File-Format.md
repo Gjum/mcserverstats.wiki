@@ -9,14 +9,27 @@ It features the following attributes:
 - was the server stopped in the end of the log? (for crash detection)
 - ??
 
-JSON Structure
---------------
+## YAML Structure
+```yaml
+started: y
+stopped: n
+first-event: 11:00:00
+last-event: 12:34:56
+online:
+  - [1234, notch, 11:11:06]
+times:
+  - [1234, notch, 11:11:00, 11:11:01]
+  - [1234, notch_renamed, 11:11:02, 11:11:03]
+  - [2345, jeb_, 11:11:04, 11:11:05]
+```
+
+## JSON Structure
 ```json
 {
   "first-event": "11:00:00",
   "last-event": "12:34:56",
   "started": true,
-  "stopped": true,
+  "stopped": false,
   "times": [
     {
       "uuid": "1234",
