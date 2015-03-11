@@ -1,10 +1,10 @@
-mc-logalizer parses logs to a JSON database to eliminate reparsing effort and also handle [various problems](Problems-and-Solutions) that appear when trying to interpret logs.
+mc-logalizer parses logs to a YAML database to eliminate reparsing effort and also handle [various problems](Problems-and-Solutions) that appear when trying to interpret logs.
 
 This page references layer 3 of the [layer model](Layer-Model).
 The parse file format is documented in [File Format](File-Format).
 
 ## Iterative Parsing
-To save time on analyzing the logs, iterative parsing is used to only parse each log (except the latest.log) once and save the relevant data in JSON.
+To save time on analyzing the logs, iterative parsing is used to only parse each log (except the latest.log) once and save the relevant data in YAML.
 It works based on the following assumptions:
 
   - there is a parsed pendant of every previous log file (#3)
@@ -14,7 +14,7 @@ It works based on the following assumptions:
 
 This leads to the following meta-parsing process:
 
-1. The get data-call references a specific time. Determine whether the time slice is existent (log) and present in the database (JSON) or not.
+1. The get data-call references a specific time. Determine whether the time slice is existent (log) and present in the database (YAML) or not.
 2. If it is present, skip to 3. If not, parse (layer 4) (all earlier logs if not parsed and) the log referred to.
 3. Read requested data from log and return
 
@@ -46,23 +46,26 @@ condjson(yes)->read->return
 See also the [Layer Model](Layer-Model).
 
 ## Parser Test Cases
-- restart
-  - during the day
-  - at midnight
-- incomplete logs
-  - *midnight wrapping*
-    - at the beginning & the end of the log
-    - with & without players online
-  - server stopped
-  - crash:
-    - java error
-    - no error, log looks like *midnight wrapping*
-- multiple consecutive logins
-  - login from other location
-  - client timeout, server not noticing
-- players online on stop
-- player renaming
-  - multi login
-- disturbing chat
-  - using keywords like stop, start, join etc.
-- random lines without timestamp (e.g. java errors)
+- [ ] restart
+  - [x] during the day
+  - [ ] at midnight
+- [x] incomplete logs
+  - [x] *midnight wrapping*
+    - [x] at the beginning & the end of the log
+    - [x] with,
+    - [ ] without players online
+  - [x] server stopped
+  - [x] crash:
+    - [ ] java error
+    - [x] no error, log looks like *midnight wrapping*
+- [x] multiple consecutive logins: keep as one session?
+  - [x] login from other location
+    - [x] old style (join old, join new, leave old, leave new)
+    - [x] new style (join old, leave old, join new, leave new)
+  - [ ] client timeout, server not noticing
+- [x] players online on stop
+- [ ] player renaming
+  - [ ] multi login
+- [ ] disturbing chat
+  - [ ] using keywords like stop, start, join etc.
+- [ ] random lines without timestamp (e.g. java errors)
