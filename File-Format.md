@@ -6,8 +6,8 @@ started: true # Was the server started at the beginning the log?
 stopped: false # Was the server stopped at the end of the log?
 first_event: 1425999800 # timestamp of the first line with a time
 last_event: 1425999999 # timestamp of the last line with a time
-online: # map of name: [UUID, from-timestamp]
-  notch: [12345678-1234-1234-1234-1234567890ab, 1425999906]
+online: # map of name: [UUID, from-timestamp, number of joins-leaves for multi-join]
+  notch: [12345678-1234-1234-1234-1234567890ab, 1425999906, 1]
 times: # list of [UUID, from-timestamp, to-timestamp, name]
   - [12345678-1234-1234-1234-1234567890ab, 1425999900, 1425999901, notch]
   - [12345678-1234-1234-1234-1234567890ab, 1425999902, 1425999904, notch_renamed]
