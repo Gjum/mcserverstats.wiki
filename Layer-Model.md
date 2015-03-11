@@ -2,14 +2,14 @@ Functionality can be splitted into two main tasks: Parsing logs incrementally an
 
 A layer model is introduced to organize the various tasks.
 
-## 1. layer
+## Layer 1
 - provides UI
 - possibly merge with layer 2
 - for certain use-cases (e.g. *"create timeline of last 24h for website"*)
 - for detailed interaction with layer 2 (every possibility)
 - interface to get multiple text outputs at once
 
-## 2. layer
+## Layer 2
 - calculates the end data
 - generalized versions of all possible tasks (e.g. "draw timeline from `$time1` to `$time2` with precision `$minutes` using colors `$xyz` and `$fill` empty spaces")
   - timeline graph
@@ -19,7 +19,7 @@ A layer model is introduced to organize the various tasks.
   - ...
 - calculate data required to fulfill these tasks
 
-## 3. layer
+## Layer 3
 - organizes data storage in parsed files
 - pass requested data to layer 2
   - is the data present in the database? read
@@ -28,7 +28,7 @@ A layer model is introduced to organize the various tasks.
 - handle incremental data parsing/reading
 - issue layer 4 to write data from certain log to certain YAML file
 
-## 4. layer
+## Layer 4
 - parse a given log file into a given YAML file
 - automatically unzip
 - follow parsing assumptions
